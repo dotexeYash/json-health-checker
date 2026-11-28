@@ -1,6 +1,6 @@
 # JSON Health Checker
 
-[![Live Demo](https://img.shields.io/badge/🚀_LIVE_DEMO-Visit_Website-2f81f7?style=for-the-badge)](https://dotexeyash.github.io/json-health-checker/)
+[Live Demo ↗](https://dotexeyash.github.io/json-health-checker/)
 
 A lightweight, browser-based JSON validator and formatter built using HTML, CSS and JavaScript.
 
