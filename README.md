@@ -1,5 +1,7 @@
 # JSON Health Checker
 
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen?style=for-the-badge)](https://dotexeyash.github.io/json-health-checker/)
+
 A lightweight, browser-based JSON validator and formatter built using HTML, CSS and JavaScript.
 
 Validate JSON, detect syntax errors, format data and inspect JSON statistics — all directly in your browser.
