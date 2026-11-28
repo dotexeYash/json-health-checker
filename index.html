@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Health Checker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>JSON Health Checker</h1>
+            <p>Validate, inspect and format your JSON files.</p>
+        </header>
+
+        <main>
+            <section class="editor">
+                <div class="section-heading">
+                    <h2>JSON Input</h2>
+                    <button id="clearBtn">Clear</button>
+                </div>
+
+                <textarea id="jsonInput" placeholder="Paste your JSON here..."></textarea>
+
+                <div class="actions">
+                    <label for="fileInput" class="upload-btn">Upload JSON</label>
+                    <input type="file" id="fileInput" accept=".json,application/json">
+
+                    <button id="validateBtn">Validate JSON</button>
+                    <button id="formatBtn">Format JSON</button>
+                    <button id="copyBtn">Copy JSON</button>
+                    <button id="downloadBtn">Download JSON</button>
+                </div>
+            </section>
+
+            <section class="result">
+                <h2>Validation Result</h2>
+
+                <div id="status">Waiting for JSON input...</div>
+
+                <pre id="output">Your results will appear here.</pre>
+
+                <div class="statistics">
+                    <h2>JSON Statistics</h2>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <span id="keyCount">0</span>
+                            <p>Keys</p>
+                        </div>
+
+                        <div class="stat-card">
+                            <span id="objectCount">0</span>
+                            <p>Objects</p>
+                        </div>
+
+                        <div class="stat-card">
+                            <span id="arrayCount">0</span>
+                            <p>Arrays</p>
+                        </div>
+
+                        <div class="stat-card">
+                            <span id="valueCount">0</span>
+                            <p>Values</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>JSON Health Checker | Built for developers</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
